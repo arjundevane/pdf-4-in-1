@@ -1,1 +1,112 @@
-# pdf-4-in-1
+<div align="center">
+  <img src="assets/app-icon.png" alt="SubmitReady App Icon" width="110" />
+  <h1>SubmitReady</h1>
+  <p><strong>Redact, sign, merge, and compress sensitive PDFs offline — right on your iPhone &amp; iPad.</strong></p>
+  <p>
+    <img src="https://img.shields.io/badge/Platform-iOS%2018%2B%20%7C%20iPadOS%2018%2B-0A84FF?style=flat-square" alt="Platform iOS 18+" />
+    <img src="https://img.shields.io/badge/Processing-100%25%20On--Device-34C759?style=flat-square" alt="100% On-Device" />
+    <img src="https://img.shields.io/badge/Pricing-%247.99%20One--Time%20%7C%20No%20Subscription-5856D6?style=flat-square" alt="$7.99 One-Time | No Subscription" />
+  </p>
+</div>
+
+---
+
+## About SubmitReady
+
+**SubmitReady** is a 100% local, serverless 4-in-1 PDF utility for iPhone and iPad designed to take sensitive HR, bank, tax, rental, and government portal documents from messy to submit-ready in one fast workflow.
+
+No accounts, no cloud uploads, no developer servers, no subscriptions, and no tracking.
+
+---
+
+## Screenshots
+
+<table align="center">
+  <tr>
+    <td align="center" colspan="2">
+      <img src="screenshots/iphone_6.9/01_ios_redact_pii.png" alt="True Redaction and PII Scan" width="200" /><br />
+      <strong>True Redaction &amp; PII Scan</strong>
+    </td>
+    <td align="center" colspan="2">
+      <img src="screenshots/iphone_6.9/02_ios_sign_stamp.png" alt="Sign, Stamp and Date" width="200" /><br />
+      <strong>Sign, Stamp &amp; Date</strong>
+    </td>
+    <td align="center" colspan="2">
+      <img src="screenshots/iphone_6.9/03_ios_verify_compress.png" alt="Compress and Verify" width="200" /><br />
+      <strong>Compress &amp; Verify</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="3">
+      <img src="screenshots/iphone_6.9/04_ios_merge_organize.png" alt="Merge and Organize" width="200" /><br />
+      <strong>Merge &amp; Organize</strong>
+    </td>
+    <td align="center" colspan="3">
+      <img src="screenshots/iphone_6.9/05_ios_offline_private.png" alt="100% Offline and Private" width="200" /><br />
+      <strong>100% Offline &amp; Private</strong>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Key Features
+
+### True Destructive Redaction & Proof of Redaction
+- Draw manual blackout boxes over sensitive text or images on any page with zoom and pan precision.
+- Run **on-device Vision OCR PII auto-detection** to find SSNs, emails, phone numbers, and account or card numbers — plus **Custom Watchlist**, **Custom Label Rules**, and **Custom Regex Rules** in Settings.
+- Permanently flattens redacted pages so underlying text can never be copied, selected, or searched, and strips identifying PDF metadata (`Author`, `Creator`, `Keywords`, and more).
+- Automated post-export **Proof-of-Redaction verification** confirms zero selectable characters remain inside redacted regions and metadata is cleared before you share.
+
+### Sign, Stamp & Date
+- Draw and save reusable signatures locally using PencilKit.
+- Place, resize, and drag signatures, saved stamps, and quick date or text stamps onto any page.
+
+### Merge, Scan & Page Organization
+- Import PDFs and images (**JPG**, **PNG**, **HEIC**) via **Files**, **Photos**, the built-in **Camera Document Scanner**, or the **iOS Share Sheet / "Open In"**.
+- Merge multiple documents and scans, reorder pages with drag-and-drop, rotate sideways scans, and delete unwanted pages.
+
+### Target-Size Compression
+- Shrink PDFs to meet strict upload portal limits using presets (**&lt; 1 MB**, **&lt; 2 MB**, **&lt; 5 MB**, **&lt; 10 MB**) or a **custom target size**.
+- Adaptive DPI and JPEG quality resampling hits your target size without guessing while keeping text legible.
+
+### Auto-Save & Offline Privacy
+- Work-in-progress edits auto-save continuously on your device so backgrounding or locking your iPhone never loses progress.
+- Every feature works completely offline — even in Airplane Mode.
+
+---
+
+## Pricing
+
+- **Free:** Includes **1 free watermark-free export** to try the full redact, sign, merge, compress, and verification workflow.
+- **SubmitReady Pro — $7.99 (One-Time Purchase):**
+  - Unlimited offline exports &amp; shares
+  - True destructive redaction + verification report
+  - On-device Vision PII auto-detection
+  - Reusable signatures, stamps, merge &amp; target-size compression
+  - Pay once, own forever — **no subscription**
+
+---
+
+## Privacy Policy
+
+**SubmitReady is 100% local and serverless.**
+
+- All PDF rendering, OCR, PII detection, destructive redaction, signing, merging, compression, and verification run **completely offline on-device**.
+- Zero document uploads, zero developer servers, zero accounts, and zero analytics or tracking.
+- Your documents, saved signatures, and stamps stay strictly on your device.
+- Purchases are handled securely by Apple via StoreKit.
+
+---
+
+## Support
+
+Have a question, feature request, or bug report?
+
+- Visit the [Support Page & FAQ](SUPPORT.md)
+- Email: [arjundevane@gmail.com](mailto:arjundevane@gmail.com)
+- Open an issue in this repository: [GitHub Issues](https://github.com/arjundevane/pdf-4-in-1/issues)
+
+---
+
+*Requires iOS 18.0 or later (iPhone &amp; iPad).*

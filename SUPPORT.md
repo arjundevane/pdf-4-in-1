@@ -16,7 +16,7 @@ Tap the **Share** button in Mail, Safari, or Files and choose **SubmitReady** (o
 Standard black-box markup leaves the underlying text selectable and searchable. SubmitReady destructively flattens and rasterizes redacted pages so the hidden text is permanently destroyed, strips identifying PDF metadata, and runs an automated **Proof-of-Redaction** verification check confirming zero leaked characters remain inside redacted regions.
 
 ### How do I customize automatic sensitive-info (PII) detection?
-Open **Settings → PII Detection** to toggle built-in detectors (SSNs, emails, phone numbers, account/card numbers) or configure your own **Custom Watchlist**, **Custom Label Rules**, and **Custom Regex Rules**.
+Open **Settings → PII Detection** to enable **Regional ID Packs** and **Multi-Language Vision OCR**, toggle built-in detectors (SSNs, emails, phone numbers, account/card numbers), or configure your own **Personal Watchlist**, **Custom Field Rules**, and **Custom Regex Rules** with live testing.
 
 ### How do I shrink a PDF under a portal's file size limit?
 When you're ready to export, open **Export** and choose a preset (**< 1 MB**, **< 2 MB**, **< 5 MB**, **< 10 MB**) or enter a **custom target size**. SubmitReady automatically adjusts DPI and JPEG quality to fit your target limit while keeping text legible.

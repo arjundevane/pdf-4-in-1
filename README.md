@@ -23,27 +23,47 @@ No accounts, no cloud uploads, no developer servers, no subscriptions, and no tr
 
 <table align="center">
   <tr>
-    <td align="center" colspan="2">
-      <img src="screenshots/iphone_6.9/01_ios_redact_pii.png" alt="True Redaction and PII Scan" width="200" /><br />
+    <td align="center" width="20%">
+      <img src="screenshots/iphone_6.9/01_ios_redact_pii.png" alt="True Redaction and PII Scan" width="175" /><br />
       <strong>True Redaction &amp; PII Scan</strong>
     </td>
-    <td align="center" colspan="2">
-      <img src="screenshots/iphone_6.9/02_ios_sign_stamp.png" alt="Sign, Stamp and Date" width="200" /><br />
+    <td align="center" width="20%">
+      <img src="screenshots/iphone_6.9/02_ios_sign_stamp.png" alt="Sign, Stamp and Date" width="175" /><br />
       <strong>Sign, Stamp &amp; Date</strong>
     </td>
-    <td align="center" colspan="2">
-      <img src="screenshots/iphone_6.9/03_ios_verify_compress.png" alt="Compress and Verify" width="200" /><br />
+    <td align="center" width="20%">
+      <img src="screenshots/iphone_6.9/03_ios_verify_compress.png" alt="Compress and Verify" width="175" /><br />
       <strong>Compress &amp; Verify</strong>
+    </td>
+    <td align="center" width="20%">
+      <img src="screenshots/iphone_6.9/04_ios_merge_organize.png" alt="Merge and Organize" width="175" /><br />
+      <strong>Merge &amp; Organize</strong>
+    </td>
+    <td align="center" width="20%">
+      <img src="screenshots/iphone_6.9/05_ios_offline_private.png" alt="100% Offline and Private" width="175" /><br />
+      <strong>100% Offline &amp; Private</strong>
     </td>
   </tr>
   <tr>
-    <td align="center" colspan="3">
-      <img src="screenshots/iphone_6.9/04_ios_merge_organize.png" alt="Merge and Organize" width="200" /><br />
-      <strong>Merge &amp; Organize</strong>
+    <td align="center" width="20%">
+      <img src="screenshots/iphone_6.9/06_ios_regional_ocr.png" alt="Regional IDs and OCR" width="175" /><br />
+      <strong>Regional IDs &amp; OCR</strong>
     </td>
-    <td align="center" colspan="3">
-      <img src="screenshots/iphone_6.9/05_ios_offline_private.png" alt="100% Offline and Private" width="200" /><br />
-      <strong>100% Offline &amp; Private</strong>
+    <td align="center" width="20%">
+      <img src="screenshots/iphone_6.9/07_ios_watchlist.png" alt="Personal Watchlist" width="175" /><br />
+      <strong>Personal Watchlist</strong>
+    </td>
+    <td align="center" width="20%">
+      <img src="screenshots/iphone_6.9/08_ios_custom_labels.png" alt="Custom Field Rules" width="175" /><br />
+      <strong>Custom Field Rules</strong>
+    </td>
+    <td align="center" width="20%">
+      <img src="screenshots/iphone_6.9/09_ios_regex_rules.png" alt="Custom Regex Engine" width="175" /><br />
+      <strong>Custom Regex Engine</strong>
+    </td>
+    <td align="center" width="20%">
+      <img src="screenshots/iphone_6.9/10_ios_stamp_library.png" alt="Stamp and Ink Vault" width="175" /><br />
+      <strong>Stamp &amp; Ink Vault</strong>
     </td>
   </tr>
 </table>
@@ -54,12 +74,19 @@ No accounts, no cloud uploads, no developer servers, no subscriptions, and no tr
 
 ### True Destructive Redaction & Proof of Redaction
 - Draw manual blackout boxes over sensitive text or images on any page with zoom and pan precision.
-- Run **on-device Vision OCR PII auto-detection** to find SSNs, emails, phone numbers, and account or card numbers — plus **Custom Watchlist**, **Custom Label Rules**, and **Custom Regex Rules** in Settings.
+- Run **on-device Vision OCR PII auto-detection** to find SSNs, emails, phone numbers, and account or card numbers automatically.
 - Permanently flattens redacted pages so underlying text can never be copied, selected, or searched, and strips identifying PDF metadata (`Author`, `Creator`, `Keywords`, and more).
 - Automated post-export **Proof-of-Redaction verification** confirms zero selectable characters remain inside redacted regions and metadata is cleared before you share.
 
+### Advanced PII Detection & Custom Rules
+- **Regional ID Packs & Multi-Language OCR:** Enable country-specific ID formats and offline Apple Vision OCR languages to detect sensitive info across international documents.
+- **Personal Watchlist:** Save your own details (name, home address, passport number, etc.) — masked locally on-device — so SubmitReady automatically flags them for one-tap redaction on every document.
+- **Custom Field Rules:** Automatically redact values next to any workplace or global form label (such as `Employee ID`, `NIF`, or custom internal headers).
+- **Custom Regex Engine with Live Testing:** Define custom regular expressions with capture groups, live test strings, and safe offline matching for specialized IDs.
+
 ### Sign, Stamp & Date
 - Draw and save reusable signatures locally using PencilKit.
+- **Stamp & Ink Vault:** Build a reusable library of custom bordered and plain stamps in your preferred ink colors.
 - Place, resize, and drag signatures, saved stamps, and quick date or text stamps onto any page.
 
 ### Merge, Scan & Page Organization

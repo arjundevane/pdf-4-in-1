@@ -1,11 +1,11 @@
 <div align="center">
   <img src="assets/app-icon.png" alt="SubmitReady App Icon" width="110" />
   <h1>SubmitReady</h1>
-  <p><strong>Redact, sign, merge, and compress sensitive PDFs offline — right on your iPhone &amp; iPad.</strong></p>
+  <p><strong>Redact, sign, merge, and compress sensitive PDFs offline — across iPhone, iPad, and Mac.</strong></p>
   <p>
-    <img src="https://img.shields.io/badge/Platform-iOS%2018%2B%20%7C%20iPadOS%2018%2B-0A84FF?style=flat-square" alt="Platform iOS 18+" />
+    <img src="https://img.shields.io/badge/Platform-iOS%2018%2B%20%7C%20iPadOS%2018%2B%20%7C%20macOS%2015%2B-0A84FF?style=flat-square" alt="Platform iOS 18+ | iPadOS 18+ | macOS 15+" />
     <img src="https://img.shields.io/badge/Processing-100%25%20On--Device-34C759?style=flat-square" alt="100% On-Device" />
-    <img src="https://img.shields.io/badge/Pricing-%247.99%20One--Time%20%7C%20No%20Subscription-5856D6?style=flat-square" alt="$7.99 One-Time | No Subscription" />
+    <img src="https://img.shields.io/badge/Universal%20Purchase-%247.99%20One--Time%20%7C%20No%20Subscription-5856D6?style=flat-square" alt="Universal Purchase | $7.99 One-Time | No Subscription" />
   </p>
 </div>
 
@@ -13,13 +13,50 @@
 
 ## About SubmitReady
 
-**SubmitReady** is a 100% local, serverless 4-in-1 PDF utility for iPhone and iPad designed to take sensitive HR, bank, tax, rental, and government portal documents from messy to submit-ready in one fast workflow.
+**SubmitReady** is a 100% local, serverless 4-in-1 PDF utility for **iPhone, iPad, and Mac** designed to take sensitive HR, bank, tax, rental, and government portal documents from messy to submit-ready in one fast workflow.
 
-No accounts, no cloud uploads, no developer servers, no subscriptions, and no tracking.
+**Universal Purchase:** Buy once and unlock SubmitReady Pro across **iPhone, iPad, and Mac**—no accounts, no cloud uploads, no developer servers, no subscriptions, and no tracking.
 
 ---
 
 ## Screenshots
+
+### macOS
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <img src="screenshots/macos/01_home_mac.png" alt="SubmitReady on macOS — Home and Finder Drag & Drop" width="300" /><br />
+      <strong>100% Offline on Mac</strong>
+    </td>
+    <td align="center" width="33%">
+      <img src="screenshots/macos/02_redact_mac.png" alt="Auto-Detect and Truly Redact PII on Mac" width="300" /><br />
+      <strong>True Redaction &amp; PII Scan</strong>
+    </td>
+    <td align="center" width="33%">
+      <img src="screenshots/macos/03_sign_mac.png" alt="Sign, Date and Stamp on Mac" width="300" /><br />
+      <strong>Sign, Date &amp; Stamp</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="3">
+      <table align="center">
+        <tr>
+          <td align="center">
+            <img src="screenshots/macos/04_organize_mac.png" alt="Merge, Reorder and Rotate Pages on Mac" width="320" /><br />
+            <strong>Merge &amp; Organize</strong>
+          </td>
+          <td align="center">
+            <img src="screenshots/macos/05_export_mac.png" alt="Verify Redaction and Hit Size Limits on Mac" width="320" /><br />
+            <strong>Verify &amp; Save to Finder</strong>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+### iPhone
 
 <table align="center">
   <tr>
@@ -76,7 +113,7 @@ No accounts, no cloud uploads, no developer servers, no subscriptions, and no tr
 - Draw manual blackout boxes over sensitive text or images on any page with zoom and pan precision.
 - Run **on-device Vision OCR PII auto-detection** to find SSNs, emails, phone numbers, and account or card numbers automatically.
 - Permanently flattens redacted pages so underlying text can never be copied, selected, or searched, and strips identifying PDF metadata (`Author`, `Creator`, `Keywords`, and more).
-- Automated post-export **Proof-of-Redaction verification** confirms zero selectable characters remain inside redacted regions and metadata is cleared before you share.
+- Automated post-export **Proof-of-Redaction verification** confirms zero selectable characters remain inside redacted regions and metadata is cleared before you save or share.
 
 ### Advanced PII Detection & Custom Rules
 - **Regional ID Packs & Multi-Language OCR:** Enable country-specific ID formats and offline Apple Vision OCR languages to detect sensitive info across international documents.
@@ -90,15 +127,21 @@ No accounts, no cloud uploads, no developer servers, no subscriptions, and no tr
 - Place, resize, and drag signatures, saved stamps, and quick date or text stamps onto any page.
 
 ### Merge, Scan & Page Organization
-- Import PDFs and images (**JPG**, **PNG**, **HEIC**) via **Files**, **Photos**, the built-in **Camera Document Scanner**, or the **iOS Share Sheet / "Open In"**.
+- **iPhone & iPad:** Import PDFs and images (**JPG**, **PNG**, **HEIC**) via **Files**, **Photos**, the built-in **Camera Document Scanner**, or the **iOS Share Sheet / "Open In"**.
+- **Mac:** Drag and drop PDFs or images straight from **Finder**, right-click any PDF → **Open With → SubmitReady**, or import with **`⌘O`**.
 - Merge multiple documents and scans, reorder pages with drag-and-drop, rotate sideways scans, and delete unwanted pages.
+
+### Built for Mac
+- **Native Menu Bar Shortcuts:** `⌘O` Import PDF or Image, `⇧⌘F` Scan Page for PII, `⌘R` Rotate Page 90°, `⌘Z` Undo Last Redaction, `⌘1`–`⌘4` switch between Redact / Sign / Organize / Export, `⌘+` / `⌘-` / `⌘0` Zoom, and `⌘E` Export / Save PDF.
+- **Desktop Export:** Primary **Save Submit-Ready PDF…** dialog saves directly to Finder (alongside **Share…**).
+- **Mouse-Friendly Zoom Controls:** Dedicated `-`, `100%`, and `+` buttons right in the editor toolbar—no trackpad pinch required.
 
 ### Target-Size Compression
 - Shrink PDFs to meet strict upload portal limits using presets (**&lt; 1 MB**, **&lt; 2 MB**, **&lt; 5 MB**, **&lt; 10 MB**) or a **custom target size**.
 - Adaptive DPI and JPEG quality resampling hits your target size without guessing while keeping text legible.
 
 ### Auto-Save & Offline Privacy
-- Work-in-progress edits auto-save continuously on your device so backgrounding or locking your iPhone never loses progress.
+- Work-in-progress edits auto-save continuously on your device so closing the app or locking your iPhone, iPad, or Mac never loses progress.
 - Every feature works completely offline — even in Airplane Mode.
 
 ---
@@ -106,7 +149,8 @@ No accounts, no cloud uploads, no developer servers, no subscriptions, and no tr
 ## Pricing
 
 - **Free:** Includes **1 free watermark-free export** to try the full redact, sign, merge, compress, and verification workflow.
-- **SubmitReady Pro — $7.99 (One-Time Purchase):**
+- **SubmitReady Pro — $7.99 (One-Time Universal Purchase):**
+  - **Works across iPhone, iPad, and Mac with one purchase**
   - Unlimited offline exports &amp; shares
   - True destructive redaction + verification report
   - On-device Vision PII auto-detection
@@ -136,4 +180,4 @@ Have a question, feature request, or bug report?
 
 ---
 
-*Requires iOS 18.0 or later (iPhone &amp; iPad).*
+*Requires iOS 18.0, iPadOS 18.0, or macOS 15.0 (Sequoia) or later (iPhone, iPad &amp; Mac — Universal Purchase).*

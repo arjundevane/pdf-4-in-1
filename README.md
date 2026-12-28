@@ -1,26 +1,28 @@
 <div align="center">
-  <img src="assets/app-icon.png" alt="SubmitReady App Icon" width="110" />
-  <h1>SubmitReady</h1>
-  <p><strong>Redact, sign, merge, and compress sensitive PDFs offline — across iPhone, iPad, and Mac.</strong></p>
+  <img src="assets/app-icon.png" alt="Redact PDF App Icon" width="110" />
+  <h1>Redact PDF: Sign &amp; Compress</h1>
+  <p><strong>Permanently redact, sign, merge, OCR, and compress sensitive PDFs offline — across iPhone, iPad, and Mac.</strong></p>
+  <p><em>Formerly SubmitReady</em></p>
   <p>
     <a href="https://apps.apple.com/app/id6849560927"><img src="https://img.shields.io/badge/Download%20on%20the-App%20Store-000000?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="Download on the App Store (iPhone, iPad &amp; Mac)" /></a>
     <img src="https://img.shields.io/badge/Platform-iOS%2018%2B%20%7C%20iPadOS%2018%2B%20%7C%20macOS%2015%2B-0A84FF?style=flat-square" alt="Platform iOS 18+ | iPadOS 18+ | macOS 15+" />
+    <img src="https://img.shields.io/badge/Languages-20%20Localized-FF9500?style=flat-square" alt="20 Localized Languages" />
     <img src="https://img.shields.io/badge/Processing-100%25%20On--Device-34C759?style=flat-square" alt="100% On-Device" />
     <img src="https://img.shields.io/badge/Universal%20Purchase-%247.99%20One--Time%20%7C%20No%20Subscription-5856D6?style=flat-square" alt="Universal Purchase | $7.99 One-Time | No Subscription" />
   </p>
 </div>
 
 <p align="center">
-  <img src="assets/header.png" alt="SubmitReady — Buy Once for iPhone, iPad &amp; Mac" width="100%" />
+  <img src="assets/header.png" alt="Redact PDF — Buy Once for iPhone, iPad &amp; Mac" width="100%" />
 </p>
 
 ---
 
-## About SubmitReady
+## About Redact PDF
 
-**SubmitReady** is a 100% local, serverless 4-in-1 PDF utility for **iPhone, iPad, and Mac** designed to take sensitive HR, bank, tax, rental, and government portal documents from messy to submit-ready in one fast workflow.
+**Redact PDF: Sign &amp; Compress** *(formerly SubmitReady)* is a 100% local, serverless PDF utility for **iPhone, iPad, and Mac** designed to take sensitive HR, bank, tax, rental, and government portal documents from messy to submit-ready in one fast workflow.
 
-**Universal Purchase:** Buy once and unlock SubmitReady Pro across **iPhone, iPad, and Mac**—no accounts, no cloud uploads, no developer servers, no subscriptions, and no tracking.
+**Universal Purchase:** Buy once and unlock Redact PDF Pro across **iPhone, iPad, and Mac**—localized in **20 languages**, with no accounts, no cloud uploads, no developer servers, no subscriptions, and no tracking.
 
 ---
 
@@ -122,7 +124,7 @@
 
 ### Advanced PII Detection & Custom Rules
 - **Regional ID Packs & Multi-Language OCR:** Enable country-specific ID formats and offline Apple Vision OCR languages to detect sensitive info across international documents.
-- **Personal Watchlist:** Save your own details (name, home address, passport number, etc.) — masked locally on-device — so SubmitReady automatically flags them for one-tap redaction on every document.
+- **Personal Watchlist:** Save your own details (name, home address, passport number, etc.) — masked locally on-device — so Redact PDF automatically flags them for one-tap redaction on every document.
 - **Custom Field Rules:** Automatically redact values next to any workplace or global form label (such as `Employee ID`, `NIF`, or custom internal headers).
 - **Custom Regex Engine with Live Testing:** Define custom regular expressions with capture groups, live test strings, and safe offline matching for specialized IDs.
 
@@ -133,7 +135,7 @@
 
 ### Merge, Scan & Page Organization
 - **iPhone & iPad:** Import PDFs and images (**JPG**, **PNG**, **HEIC**) via **Files**, **Photos**, the built-in **Camera Document Scanner**, or the **iOS Share Sheet / "Open In"**.
-- **Mac:** Drag and drop PDFs or images straight from **Finder**, right-click any PDF → **Open With → SubmitReady**, or import with **`⌘O`**.
+- **Mac:** Drag and drop PDFs or images straight from **Finder**, right-click any PDF → **Open With → Redact PDF**, or import with **`⌘O`**.
 - Merge multiple documents and scans, reorder pages with drag-and-drop, rotate sideways scans, and delete unwanted pages.
 
 ### Built for Mac
@@ -145,8 +147,9 @@
 - Shrink PDFs to meet strict upload portal limits using presets (**&lt; 1 MB**, **&lt; 2 MB**, **&lt; 5 MB**, **&lt; 10 MB**) or a **custom target size**.
 - Adaptive DPI and JPEG quality resampling hits your target size without guessing while keeping text legible.
 
-### Auto-Save & Offline Privacy
+### Auto-Save, 20 Languages &amp; Offline Privacy
 - Work-in-progress edits auto-save continuously on your device so closing the app or locking your iPhone, iPad, or Mac never loses progress.
+- Full interface localized in **20 languages**: English, Spanish (Latin America &amp; Spain), Simplified &amp; Traditional Chinese, Japanese, Korean, German, French, Portuguese (Brazil), Italian, Dutch, Russian, Arabic, Turkish, Polish, Swedish, Indonesian, Vietnamese, and Thai.
 - Every feature works completely offline — even in Airplane Mode.
 
 ---
@@ -154,7 +157,7 @@
 ## Pricing
 
 - **Free:** Includes **1 free watermark-free export** to try the full redact, sign, merge, compress, and verification workflow.
-- **SubmitReady Pro — $7.99 (One-Time Universal Purchase):**
+- **Redact PDF Pro — $7.99 (One-Time Universal Purchase):**
   - **Works across iPhone, iPad, and Mac with one purchase**
   - Unlimited offline exports &amp; shares
   - True destructive redaction + verification report
@@ -166,7 +169,7 @@
 
 ## Privacy Policy
 
-**SubmitReady is 100% local and serverless.**
+**Redact PDF: Sign &amp; Compress is 100% local and serverless.**
 
 - All PDF rendering, OCR, PII detection, destructive redaction, signing, merging, compression, and verification run **completely offline on-device**.
 - Zero document uploads, zero developer servers, zero accounts, and zero analytics or tracking.

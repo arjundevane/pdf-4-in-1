@@ -3,11 +3,16 @@
   <h1>SubmitReady</h1>
   <p><strong>Redact, sign, merge, and compress sensitive PDFs offline — across iPhone, iPad, and Mac.</strong></p>
   <p>
+    <a href="https://apps.apple.com/app/id6849560927"><img src="https://img.shields.io/badge/Download%20on%20the-App%20Store-000000?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="Download on the App Store (iPhone, iPad &amp; Mac)" /></a>
     <img src="https://img.shields.io/badge/Platform-iOS%2018%2B%20%7C%20iPadOS%2018%2B%20%7C%20macOS%2015%2B-0A84FF?style=flat-square" alt="Platform iOS 18+ | iPadOS 18+ | macOS 15+" />
     <img src="https://img.shields.io/badge/Processing-100%25%20On--Device-34C759?style=flat-square" alt="100% On-Device" />
     <img src="https://img.shields.io/badge/Universal%20Purchase-%247.99%20One--Time%20%7C%20No%20Subscription-5856D6?style=flat-square" alt="Universal Purchase | $7.99 One-Time | No Subscription" />
   </p>
 </div>
+
+<p align="center">
+  <img src="assets/header.png" alt="SubmitReady — Buy Once for iPhone, iPad &amp; Mac" width="100%" />
+</p>
 
 ---
 
